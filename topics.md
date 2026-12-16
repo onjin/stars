@@ -2012,7 +2012,7 @@
 
 ## json 
 
-- [gepheum/skir](https://github.com/gepheum/skir) - Types that travel.
+- [gepheum/skir](https://github.com/gepheum/skir) - A schema language for data models and type-safe RPCs. The compiler generates code in 20 languages.
 - [rest-sh/restish](https://github.com/rest-sh/restish) - Restish is a CLI for interacting with REST-ish HTTP APIs with some nice features built-in
 - [tabulator-tables/tabulator](https://github.com/tabulator-tables/tabulator) - Interactive Tables and Data Grids for JavaScript
 - [neilotoole/sq](https://github.com/neilotoole/sq) - sq data wrangler
